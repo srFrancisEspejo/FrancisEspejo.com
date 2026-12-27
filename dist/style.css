@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#080809;color:#f8f8fa;font-family:"Segoe UI",Arial,sans-serif;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,#141416 0%,transparent 56%)}
+main{position:relative;width:100%;padding:4rem .8rem;animation:enter .65s ease-out}
+h1{font-size:clamp(1.65rem,4vw,3rem);font-weight:600;letter-spacing:.085em;line-height:1.16;margin:0 0 2rem;text-wrap:balance}
+.portrait{width:clamp(8rem,19vmin,11rem);aspect-ratio:1;margin:auto;position:relative;border-radius:50%;padding:5px;background:linear-gradient(145deg,#ffffff40,transparent 58%,#eb233bba);box-shadow:0 12px 45px #0008}
+.portrait:before{content:"";position:absolute;inset:1px;border-radius:50%;background:#0b0b0c}
+img{position:relative;width:100%;height:auto;display:block;border-radius:50%}
+p{margin:0;line-height:1.5;text-wrap:balance}
+.role{font-size:clamp(1rem,1.55vw,1.25rem);font-weight:500;margin:1.6rem auto .5rem}
+b{color:#ff4053;padding:0 .24em}
+.motto{font-size:1rem;color:#b5b5bc}
+nav{display:flex;align-items:center;justify-content:center;gap:clamp(.45rem,2vw,1.85rem);margin:1.75rem auto 0}
+a,button{display:grid;place-items:center;position:relative;color:inherit;width:46px;height:46px;border-radius:50%;transition:background .22s,color .22s,transform .22s}
+svg{width:clamp(23px,2.1vw,29px);fill:currentColor}
+a:hover,a:focus-visible,button:hover{color:#ff4c5a;transform:translateY(-3px);background:#ff35410f}
+:focus-visible{outline:2px solid #ff5569;outline-offset:3px}
+a span{position:absolute;top:110%;color:white;font-size:.875rem;opacity:0;white-space:nowrap;pointer-events:none;transition:opacity .2s}
+a:hover span,a:focus-visible span{opacity:1}
+button{position:absolute;right:12px;bottom:10px;border:none;background:transparent;cursor:pointer;color:#909096}
+button svg{width:18px}
+[hidden]{display:none}
+@keyframes enter{from{opacity:0;transform:translateY(7px)}}
+@media(max-width:450px){h1{font-size:clamp(1.45rem,7vw,2rem)}b{padding:0}.role{font-size:1rem}.motto{max-width:18rem;margin:auto}nav{gap:1.7vw}}
+@media(max-height:540px){main{padding:2rem .7rem 3.2rem}h1{font-size:1.7rem;margin-bottom:.75rem}.portrait{width:5.5rem}.role,nav{margin-top:.7rem}button{position:fixed;bottom:0;right:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none;transition:none}}

@@ -1,0 +1,9 @@
+francisespejo.com {
+    root * /srv/francis/dist
+    encode zstd gzip
+    file_server
+}
+
+www.francisespejo.com {
+    redir https://francisespejo.com{uri} permanent
+}
