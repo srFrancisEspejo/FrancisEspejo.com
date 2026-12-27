@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#080809;color:#f8f8fa;font-family:"Segoe UI",Arial,sans-serif;text-align:center}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:#080809;color:#f8f8fa;font-family:"Space Grotesk","Segoe UI",Arial,sans-serif;text-align:center}
 canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,#141416 0%,transparent 56%)}
 main{position:relative;width:100%;padding:4rem .8rem;animation:enter .65s ease-out}
 h1{font-size:clamp(1.65rem,4vw,3rem);font-weight:600;letter-spacing:.085em;line-height:1.16;margin:0 0 2rem;text-wrap:balance}
@@ -9,7 +9,7 @@ img{position:relative;width:100%;height:auto;display:block;border-radius:50%}
 p{margin:0;line-height:1.5;text-wrap:balance}
 .role{font-size:clamp(1rem,1.55vw,1.25rem);font-weight:500;margin:1.6rem auto .5rem}
 b{color:#ff4053;padding:0 .24em}
-.motto{font-size:1rem;color:#b5b5bc}
+.motto{font-size:1rem;font-weight:500;letter-spacing:.045em;color:#b5b5bc}
 nav{display:flex;align-items:center;justify-content:center;gap:clamp(.45rem,2vw,1.85rem);margin:1.75rem auto 0}
 a,button{display:grid;place-items:center;position:relative;color:inherit;width:46px;height:46px;border-radius:50%;transition:background .22s,color .22s,transform .22s}
 svg{width:clamp(23px,2.1vw,29px);fill:currentColor}
