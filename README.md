@@ -1,19 +1,121 @@
-# Francis Espejo
+<h1 align="center">FRANCISESPEJO.COM</h1>
 
-Página estática en español. Sin instalación, compilación, cookies ni recursos de terceros. Abre dist/index.html para verla en local.
+<p align="center">
+  <strong>Personal Website · Digital Identity · Technology</strong>
+</p>
 
-## Publicación
+<p align="center">
+  <em>Technology with purpose. Security by design.</em>
+</p>
 
-Sube el contenido de dist a la raíz del alojamiento de francisespejo.com. Activa HTTPS y redirige HTTP y www al dominio principal. Conserva los registros DNS del blog y del correo. Comprueba los enlaces y la vista previa social desde el dominio definitivo.
+<p align="center">
+  <a href="https://francisespejo.com/">
+    <img src="https://img.shields.io/badge/WEBSITE-francisespejo.com-C52335?style=for-the-badge" alt="Visit website">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/LICENSE-MIT-24292e?style=for-the-badge" alt="MIT License">
+  </a>
+</p>
 
-Si utilizas Caddy, apunta los registros de francisespejo.com y www al servidor, copia dist en /srv/francis/dist y usa el Caddyfile incluido. Deja accesibles los puertos 80 y 443 para HTTPS automático. Si no gestionas www, elimina ese bloque.
+---
 
-Tras publicar, verifica la propiedad en Google Search Console y Bing Webmaster Tools, envía https://francisespejo.com/sitemap.xml y comprueba la indexación de la portada. Ejecuta Lighthouse en móvil y escritorio sobre HTTPS.
+## 🌐 About
 
-## Mantenimiento
+**FrancisEspejo.com** is my official personal website and the central hub of my digital presence.
 
-- dist/index.html contiene la presentación, enlaces, iconos SVG y datos estructurados. Actualiza también sameAs al cambiar perfiles.
-- dist/style.css controla colores y diseño. dist/motion.js dibuja el fondo.
-- dist/assets contiene el retrato cuadrado, la imagen social de 1200 × 630 y el favicon.
-- Para trabajar el posicionamiento en consultoría, publica casos prácticos propios en el blog y enlázalos desde la portada. Describe servicios solo cuando estén disponibles.
+It connects my professional identity, technical interests, publications, open-source projects and social profiles in a single place.
 
+The website reflects my interest in IT systems, cybersecurity and software development, as well as my commitment to continuous learning, independence and original work.
+
+Designed around simplicity, performance and accessibility, it serves as the foundation of my personal presence on the web.
+
+## ✨ Features
+
+- Minimalist dark interface with subtle red accents.
+- Responsive design across desktop, tablet and mobile devices.
+- Interactive background animations and smooth transitions.
+- Modern typography powered by Space Grotesk.
+- Semantic HTML and technical SEO.
+- Schema.org structured data and social sharing metadata.
+- Lightweight architecture without unnecessary frameworks.
+- Automated deployment through Cloudflare.
+
+## ⚙️ Technology Stack
+
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)
+
+## 📁 Project Structure
+
+```text
+FrancisEspejo.com/
+├── dist/
+│   ├── assets/
+│   ├── index.html
+│   ├── style.css
+│   ├── motion.js
+│   ├── robots.txt
+│   └── sitemap.xml
+├── Caddyfile
+├── wrangler.jsonc
+├── LICENSE
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/srFrancisEspejo/FrancisEspejo.com.git
+cd FrancisEspejo.com
+```
+
+Open `dist/index.html` in your browser.
+
+The website is built using standard web technologies and does not require a build process or framework installation.
+
+## ☁️ Deployment
+
+The production website is hosted on **Cloudflare Workers**, with GitHub serving as the source repository.
+
+Changes pushed to the main branch are automatically deployed through the configured Cloudflare integration.
+
+**Production URL:** [francisespejo.com](https://francisespejo.com/)
+
+## 🔗 Connect with me
+
+<p align="left">
+  <a href="https://francisespejo.com/">
+    <img src="https://img.shields.io/badge/Website-C52335?style=for-the-badge" alt="Website">
+  </a>
+  <a href="https://blog.francisespejo.com/">
+    <img src="https://img.shields.io/badge/Blog-18181B?style=for-the-badge&logo=readme&logoColor=white" alt="Blog">
+  </a>
+  <a href="https://github.com/srFrancisEspejo">
+    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/francisespejo/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn">
+  </a>
+  <a href="https://x.com/SrFrancisEspejo">
+    <img src="https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+</p>
+
+## 📄 License
+
+This project is released under the [MIT License](LICENSE).
+
+---
+
+<p align="center">
+  <strong>FRANCIS ESPEJO</strong>
+</p>
+
+<p align="center">
+  <em>Technology with purpose. Security by design.</em>
+</p>
