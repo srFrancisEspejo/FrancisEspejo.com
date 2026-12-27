@@ -9,11 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="https://francisespejo.com/"><img src="docs/badges/visit.png" height="28" alt="Visit website"></a>
+  <a href="LICENSE"><img src="docs/badges/mit.png" height="28" alt="MIT License"></a>
+</p>
+
+<p align="center">
   <a href="https://francisespejo.com/">
-    <img src="https://img.shields.io/badge/WEBSITE-francisespejo.com-C52335?style=for-the-badge" alt="Visit website">
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/LICENSE-MIT-24292e?style=for-the-badge" alt="MIT License">
+    <img src="dist/assets/francisespejo-com.png" width="100%" alt="Preview of francisespejo.com">
   </a>
 </p>
 
@@ -42,11 +44,13 @@ Designed around simplicity, performance and accessibility, it serves as the foun
 
 ## ⚙️ Technology Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-18181B?style=for-the-badge&logo=css&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img src="docs/badges/html5.png" height="28" alt="HTML5">
+  <img src="docs/badges/css.png" height="28" alt="CSS3">
+  <img src="docs/badges/javascript.png" height="28" alt="JavaScript">
+  <img src="docs/badges/cloudflare.png" height="28" alt="Cloudflare">
+  <img src="docs/badges/github.png" height="28" alt="GitHub">
+</p>
 
 ## 📁 Project Structure
 
@@ -59,6 +63,8 @@ FrancisEspejo.com/
 │   ├── motion.js
 │   ├── robots.txt
 │   └── sitemap.xml
+├── docs/
+│   └── badges/
 ├── Caddyfile
 ├── wrangler.jsonc
 ├── LICENSE
@@ -88,22 +94,12 @@ Changes pushed to the main branch are automatically deployed through the configu
 
 ## 🔗 Connect with me
 
-<p align="left">
-  <a href="https://francisespejo.com/">
-    <img src="https://img.shields.io/badge/Website-C52335?style=for-the-badge" alt="Website">
-  </a>
-  <a href="https://blog.francisespejo.com/">
-    <img src="https://img.shields.io/badge/Blog-18181B?style=for-the-badge&logo=readme&logoColor=white" alt="Blog">
-  </a>
-  <a href="https://github.com/srFrancisEspejo">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/francisespejo/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn">
-  </a>
-  <a href="https://x.com/SrFrancisEspejo">
-    <img src="https://img.shields.io/badge/X-18181B?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
+<p>
+  <a href="https://francisespejo.com/"><img src="docs/badges/website.png" height="28" alt="Website"></a>
+  <a href="https://blog.francisespejo.com/"><img src="docs/badges/blog.png" height="28" alt="Blog"></a>
+  <a href="https://github.com/srFrancisEspejo"><img src="docs/badges/github.png" height="28" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/francisespejo/"><img src="docs/badges/linkedin.png" height="28" alt="LinkedIn"></a>
+  <a href="https://x.com/SrFrancisEspejo"><img src="docs/badges/x.png" height="28" alt="X"></a>
 </p>
 
 ## 📄 License
